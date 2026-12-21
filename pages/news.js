@@ -4,7 +4,49 @@ import { Header } from '../components/Header';
 import { Nav } from '../components/Navbar';
 import { SEO, navigation } from '../config/config';
 
+const icurePhotos = [
+  {
+    src: "/images/news/icure-2026-abu-dhabi-eamc.jpg",
+    alt: "Mohammad Alhussan and Aurelio Loris Canino at the 3rd European Arab Medical Congress in Abu Dhabi"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-gitex.jpg",
+    alt: "Aurelio and Mohammad outside the Dubai Exhibition Centre at GITEX GLOBAL"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-forbes.jpg",
+    alt: "Aurelio and Mohammad at the entrance to the Forbes Middle East Medical Tourism and Wellness Summit in Dubai"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-research-institute.jpg",
+    alt: "Mohammad and Aurelio at the Mohammed Bin Rashid Medical Research Institute in Dubai"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-gitex-global.jpg",
+    alt: "Mohammad and Aurelio beneath the GITEX GLOBAL sign in Dubai"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-forbes-summit.jpg",
+    alt: "Mohammad and Aurelio in front of the speakers’ portraits at the Forbes Middle East summit"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-exhibition.jpg",
+    alt: "Mohammad and Aurelio on the exhibition floor in Dubai"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-burj-khalifa.jpg",
+    alt: "Aurelio and Mohammad in front of the Burj Khalifa at night in Dubai"
+  },
+];
+
 export const allNews = [
+  {
+    date: "December 2026 – Trust2Wear in Dubai and Abu Dhabi with ICURe Explore",
+    description: "Dr Aurelio Loris Canino, Trust2Wear’s Entrepreneurial Lead, and PhD candidate Mohammad Alhussan continued their market discovery work in the UAE through Innovate UK’s ICURe Explore programme. They attended LIVX by GITEX GLOBAL and the Forbes Middle East Medical Tourism and Wellness Summit in Dubai, followed by the 3rd European Arab Medical Congress in Abu Dhabi. They also visited the Mohammed Bin Rashid Medical Research Institute and met with representatives of Dubai Health’s Center for Innovation and Technology, M42 and the UAE Cyber Security Council (CSC). Their discussions focused on how to build secure, reliable wearable medical devices and what patients and clinicians need from them in everyday care.",
+    image: icurePhotos[0].src,
+    photos: icurePhotos,
+    link: "https://iuk-business-connect.org.uk/opportunities/icure-explore/",
+  },
 
 {
       date: "14-16 October 2026 - Bread&Net 2026, Beirut, Lebanon",
@@ -227,6 +269,64 @@ export const allNews = [
 
 ];
 
+function NewsGallery({ photos, title }) {
+  const dialog = React.useRef(null);
+  const [index, setIndex] = React.useState(0);
+  const photo = photos[index];
+  const step = (delta) => setIndex((i) => (i + delta + photos.length) % photos.length);
+
+  return (
+    <>
+      <button
+        type="button"
+        className="position-relative border-0 p-0 bg-transparent card-img-top"
+        aria-label={`View ${photos.length} photos from ${title}`}
+        aria-haspopup="dialog"
+        onClick={() => dialog.current.showModal()}
+      >
+        <img className="card-img-top" src={photos[0].src} alt={photos[0].alt} />
+        <span className="badge bg-primary position-absolute top-0 end-0 m-2">
+          View {photos.length} photos
+        </span>
+      </button>
+      <dialog
+        ref={dialog}
+        aria-label={title}
+        className="border-0 rounded shadow p-3"
+        style={{ width: 'min(92vw, 900px)' }}
+        onClose={() => setIndex(0)}
+        onKeyDown={(event) => {
+          if (event.key === 'ArrowLeft') step(-1);
+          if (event.key === 'ArrowRight') step(1);
+        }}
+      >
+        <div className="d-flex align-items-center justify-content-between mb-2">
+          <span className="text-primary fw-bold" aria-live="polite">
+            Photo {index + 1} of {photos.length}
+          </span>
+          <button type="button" className="btn-close" aria-label="Close gallery"
+            onClick={() => dialog.current.close()} />
+        </div>
+        <figure>
+          <img key={photo.src} src={photo.src} alt={photo.alt} className="w-100"
+            style={{ height: '60vh', objectFit: 'contain' }} />
+          <figcaption className="text-center text-primary mt-2" aria-live="polite">
+            {photo.alt}
+          </figcaption>
+        </figure>
+        <div className="d-flex justify-content-between">
+          <button type="button" className="btn btn-outline-primary" onClick={() => step(-1)}>
+            Previous
+          </button>
+          <button type="button" className="btn btn-outline-primary" onClick={() => step(1)}>
+            Next
+          </button>
+        </div>
+      </dialog>
+    </>
+  );
+}
+
 const NewsPage = () => {
   // Sort news by date (newest first) when rendering
   const sortedNews = [...allNews].sort((a, b) => {
@@ -257,16 +357,20 @@ const NewsPage = () => {
             {sortedNews.map((item, index) => (
               <div key={index} className="col-md-6 col-lg-4 mb-4">
                 <div className="card h-100">
-                  <img
-                    src={item.image}
-                    alt={`News from ${item.date}`}
-                    className="card-img-top"
-                    style={{
-                      height: '200px',
-                      objectFit: 'cover',
-                      objectPosition: item.imagePosition || 'center'
-                    }}
-                  />
+                  {item.photos ? (
+                    <NewsGallery photos={item.photos} title={item.date} />
+                  ) : (
+                    <img
+                      src={item.image}
+                      alt={`News from ${item.date}`}
+                      className="card-img-top"
+                      style={{
+                        height: '200px',
+                        objectFit: 'cover',
+                        objectPosition: item.imagePosition || 'center'
+                      }}
+                    />
+                  )}
                   <div className="card-body">
                     <h5 className="card-title text-primary">{item.date}</h5>
                     <p className="card-text text-primary">{item.description}</p>
