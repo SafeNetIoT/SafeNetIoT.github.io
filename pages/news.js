@@ -22,6 +22,10 @@ const icurePhotos = [
     alt: "Mohammad and Aurelio at the Mohammed Bin Rashid Medical Research Institute in Dubai"
   },
   {
+    src: "/images/news/icure-2026-dubai-innovation-center.jpg",
+    alt: "Aurelio at Dubai Health’s Center for Innovation and Technology"
+  },
+  {
     src: "/images/news/icure-2026-dubai-gitex-global.jpg",
     alt: "Mohammad and Aurelio beneath the GITEX GLOBAL sign in Dubai"
   },
