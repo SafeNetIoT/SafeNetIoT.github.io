@@ -14,6 +14,14 @@ const icurePhotos = [
     alt: "Aurelio and Mohammad outside the Dubai Exhibition Centre at GITEX GLOBAL"
   },
   {
+    src: "/images/news/icure-2026-dubai-al-kuwaiti.jpg",
+    alt: "Mohammad Alhussan with H.E. Dr Mohamed Al Kuwaiti at GITEX GLOBAL in Dubai"
+  },
+  {
+    src: "/images/news/icure-2026-dubai-council.jpg",
+    alt: "Mohammad and H.E. Dr Mohamed Al Kuwaiti at the UAE Cybersecurity Council stand at GITEX GLOBAL"
+  },
+  {
     src: "/images/news/icure-2026-dubai-forbes.jpg",
     alt: "Aurelio and Mohammad at the entrance to the Forbes Middle East Medical Tourism and Wellness Summit in Dubai"
   },
@@ -46,10 +54,10 @@ const icurePhotos = [
 export const allNews = [
   {
     date: "December 2026 – Trust2Wear in Dubai and Abu Dhabi with ICURe Explore",
-    description: "Dr Aurelio Loris Canino, Trust2Wear’s Entrepreneurial Lead, and PhD candidate Mohammad Alhussan continued their market discovery work in the UAE through Innovate UK’s ICURe Explore programme. They attended LIVX by GITEX GLOBAL and the Forbes Middle East Medical Tourism and Wellness Summit in Dubai, followed by the 3rd European Arab Medical Congress in Abu Dhabi. They also visited the Mohammed Bin Rashid Medical Research Institute and met with representatives of Dubai Health’s Center for Innovation and Technology, M42 and the UAE Cyber Security Council (CSC). Their discussions focused on how to build secure, reliable wearable medical devices and what patients and clinicians need from them in everyday care.",
+    description: "Dr Aurelio Loris Canino, Trust2Wear’s Entrepreneurial Lead, and PhD candidate Mohammad Alhussan continued their market discovery work in the UAE through Innovate UK’s ICURe Explore programme. They attended LIVX by GITEX GLOBAL and the Forbes Middle East Medical Tourism and Wellness Summit in Dubai, followed by the 3rd European Arab Medical Congress in Abu Dhabi. At GITEX GLOBAL, Mohammad met H.E. Dr Mohamed Al Kuwaiti, Head of Cybersecurity for the UAE Government and Chairman of the UAE Cybersecurity Council (CSC). The team also visited the Mohammed Bin Rashid Medical Research Institute and met with representatives of Dubai Health’s Center for Innovation and Technology, M42 and the CSC. Their discussions focused on how to build secure, reliable wearable medical devices and what patients and clinicians need from them in everyday care.",
     image: icurePhotos[0].src,
     photos: icurePhotos,
-    link: "https://iuk-business-connect.org.uk/opportunities/icure-explore/",
+    link: "https://trust2wear.com/",
   },
 
 {
