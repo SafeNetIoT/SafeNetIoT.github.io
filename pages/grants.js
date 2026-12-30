@@ -8,6 +8,7 @@ import { Nav } from '../components/Navbar';
 import { SEO, navigation } from '../config/config';
 
 import craneImg from '../images/grants/crane.png';
+import baImg from '../images/grants/british-academy.png';
 import epsrcImg from '../images/grants/epsrc.png';
 import icureImg from '../images/grants/icure-discover.png';
 import icureExploreImg from '../images/grants/icure-explore.png';
@@ -83,6 +84,24 @@ const grantsByYear = [
         imageAlt: 'Engineering and Physical Sciences Research Council (EPSRC)',
         href: '/grants/EPSRC-IAA',
       },
+      {
+        title: 'M-IoTrim',
+        people: 'Dr Anna Maria Mandalari (PI), Yuanyuan Zhou',
+        funder: 'Huawei-UCL NNTI Joint Laboratory',
+        scheme: 'Base Exploratory Project',
+        image: nntiImg,
+        imageAlt: 'Huawei NNTI Joint Laboratory',
+        href: '/grants/M-IoTrim',
+      },
+      {
+        title: 'Pump Priming Collaboration between UK and EU Partners 2025-26',
+        people: 'Dr Anna Maria Mandalari (PI)',
+        funder: 'The British Academy',
+        funding: '£9,811.95',
+        image: baImg,
+        imageAlt: 'The British Academy',
+        href: '/grants/British-Academy',
+      },
     ],
   },
   {
@@ -155,7 +174,7 @@ const GrantsPage = () => (
         <div className="mb-5">
           <div className="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
             <h2 className="text-primary mb-0">Accepted Grants</h2>
-            <span className="badge rounded-pill text-bg-light border text-primary">8 items</span>
+            <span className="badge rounded-pill text-bg-light border text-primary">9 items</span>
           </div>
 
           {grantsByYear.map(({ year, grants }) => (

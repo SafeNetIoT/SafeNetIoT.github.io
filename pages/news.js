@@ -60,116 +60,124 @@ export const allNews = [
     link: "https://trust2wear.com/",
   },
 
-{
-      date: "14-16 October 2026 - Bread&Net 2026, Beirut, Lebanon",
-      description: "Ammara Yasin attended Bread&Net 2026, SMEX's annual digital rights unconference in Beirut, contributing to two workshops. The first, run by the Internet Society (ISOC), was 'Understanding the Internet Through Data: A Digital Rights Measurements Lab', where she demonstrated how to use internet measurement data in digital rights work. The second, 'Know Who's Watching: Counter-Appropriating Network Infrastructure', was a presentation of her in-progress research, demonstrating how civil society in the WANA region can utilise network measurement techniques to understand surveillance and dependency on foreign infrastructure. Ammara attended as part of her Mozilla Foundation Early Career Fellowship, which is hosted at SMEX.",
-      image: "images/news/b&nWorkshop.jpg",
-      link: "https://breadandnet.org/",
-      imagePosition: 'center 10%'
-     },
-
-{
-      date: "14 October 2026 - Internet Measurement Conference (IMC), Karlsruhe, Germany",
-      description: "PhD candidate Andrew Losty, as primary author, presented a collaborative paper at the ACM Internet Measurement Conference (IMC) 2026, titled Beyond the Hype: Empirical Analysis of Matter Standard’s Security and Privacy. The paper evaluates the security and privacy of Matter smart-home devices, comparing their behavior with a non-Matter baseline. The research was conducted in collaboration with Northeastern University (USA), the National University of Sciences and Technology (Pakistan), and University College London (UCL). The co-authors were Tianrui Hu, Daniel J. Dubois, Narmeen Shafqat, Aanjhan Ranganathan, David Choffnes, Anna Maria Mandalari, and Andrew Losty.",
-      image: "images/news/AL-IMC-2026-2b.png",
-      link: "https://conferences.sigcomm.org/imc/2026/",
-      imagePosition: 'center 10%'
-     },
-
-{
-      date: "September 2026 - Fieldwork in Cairo, Egypt",
-      description: "PhD Student Ammara Yasin began fieldwork in Cairo for her Mozilla Foundation Early Career Fellowship, working with the American University in Cairo (AUC). The fieldwork covers internet measurement and national digital sovereignty, and pilots her methodology for identifying the apps and IoT devices that civil society relies on and that carry the highest risk to digital sovereignty.",
-      image: "images/news/AUC.jpg",
-      link: "TODO",
-      imagePosition: 'center 10%'
-     },
-
-      
-{
-      date: "14 September 2026 - EU & Japan Cyber Resilience Act and JC-STAR Mapping: Preliminary Results presentation)",
-      description: "Ammara Yasin and Andrew Losty presented their preliminary results to the EU & Japan working group that is developing a mapping between the Cyber Resilience Act and JC-STAR. Ammara Yasin presented findings on Cyber Resilience Act (CRA) assessment mechanisms, national implementation strategies, and comparison with Japan’s JC-STAR scheme. Her work examined how CRA assessments are governed, how approaches may differ across EU Member States. Andrew Losty presented progress mapping JC-STAR ★3 Equipment requirements against ETSI EN 304 627. The mapping covers 47 requirements, categorised as Full Compliance, Partial Compliance, or No Matching Controls. Examples included resistance to brute-force attacks, algorithms for SSH authentication, and enabling services.",
-      image: "images/news/jc-star-logo.jpg",
-      link: "https://www.ipa.go.jp/en/security/jc-star/index.html",
-      imagePosition: 'center 10%'
-     },
-      
-{
-      date: "2 July 2026 - Coseners 2025 (Next Generation Networking and Multi-Service Networks Workshop)",
-      description: "Andrew Losty presented his research detailing developments in the Matter Protocol, and presents the latest research in the Standard’s Security and Privacy at the The 38th Multi-Service Networks workshop(MSN 2026) This annual workshop brings together leading researchers and practitioners to explore cutting-edge developments across networking and communications.  Attending provided valuable opportunities to engage with the wider research community and exchange insights on emerging network technologies.",
-      image: "images/news/C2026-3.png",
-      link: "https://coseners.qmul.ac.uk/coseners-2026/",
-      imagePosition: 'center 10%'
-     },
- {
-      date: "2 July 2026 - CYBERMED (Trust2Wear) Phase 2 Recommended for UCL Innovation Funding",
-      description: "We are pleased to share that CYBERMED (Trust2Wear): Dual-Communication Security for Wearable Medical Devices Using Intra-Body Communication – Phase 2 has been recommended for funding through UCL Innovation & Enterprise’s Knowledge Exchange and Innovation funding scheme. This was a highly competitive funding round, with 108 applications received and only a limited number of projects recommended for support. The project, led by Dr Anna Maria Mandalari with Dr Francesca Boem, Dr Aurelio Loris Canino and Mohammad Alhussan, will support the next stage of CYBERMED (Trust2Wear) development, exploring dual-communication approaches to improve the reliability and security of wearable medical devices using intra-body communication.",
-      image: "images/news/UCLI&E2.png",
-      link: "https://trust2wear.com/",
-      imagePosition: 'center 10%'
-     },
   {
-      date: "10 April 2026 – ICURe Discover Programme – Innovate UK / The Helix Way",
-      description: "Mohammad Alhussan has secured a place on the ICURe Discover Programme, delivered by The Helix Way. The place is funded by Innovate UK and includes up to £2,500 for market discovery activity. The programme supports early-stage research commercialisation through guided customer discovery, training, and venture development activities. Participation in ICURe Discover represents an important milestone in exploring the commercial potential and real-world impact of research emerging from the SafeNetIoT Lab.",
-      image: "images/news/1727058_cover.jpg",
-      link: "https://www.ucl.ac.uk/iccs/news/2026/apr/phd-student-secures-icure-discover-grant-innovate-uk",
-     },
+    date: "28-29 October 2026 - Europol EC3 Cyber Innovation Forum, The Hague",
+    description: "PhD candidate Yuanyuan Zhou spoke at the Europol EC3 Cyber Innovation Forum 2026, held at Europol’s headquarters in The Hague. Presenting recent SafeNetIoT research under the theme “Forensic Readiness for the IoT Era: Lawful, Explainable and Cross-Border Intelligence for European Law Enforcement”, the talk brought together work on IoT security and privacy, evolving cyber threats and criminal infrastructure, and explored how these findings could support digital investigations.",
+    image: "images/news/EuropolYuanyuan.jpg",
+    link: "",
+    imagePosition: 'center 10%'
+  },
 
-{
-      date: "9 April 2026 – Internet Society Early Career Fellow",
-      description: "Ammara Yasin has been selected as a Fellow on the Internet Society's Early Career Fellowship: a competitive, six-month programme that brings together a global cohort of 15 professionals working at the intersection of Internet technology, policy, and governance. The fellowship, delivered in partnership with the Oxford Internet Institute and American University, provides access to world-class experts and develops skills in leadership, advocacy, and Internet governance. Ammara's  participation reflects a commitment to bridging the gap between Internet engineering and policy, and to championing an open, globally connected, secure, and trustworthy Internet .",
-      image: "images/news/internet-society-logo-bg.jpg",
-      link: "https://iuk-business-connect.org.uk/opportunities/icure-discover/",
-     },
+  {
+    date: "14-16 October 2026 - Bread&Net 2026, Beirut, Lebanon",
+    description: "Ammara Yasin attended Bread&Net 2026, SMEX's annual digital rights unconference in Beirut, contributing to two workshops. The first, run by the Internet Society (ISOC), was 'Understanding the Internet Through Data: A Digital Rights Measurements Lab', where she demonstrated how to use internet measurement data in digital rights work. The second, 'Know Who's Watching: Counter-Appropriating Network Infrastructure', was a presentation of her in-progress research, demonstrating how civil society in the WANA region can utilise network measurement techniques to understand surveillance and dependency on foreign infrastructure. Ammara attended as part of her Mozilla Foundation Early Career Fellowship, which is hosted at SMEX.",
+    image: "images/news/b&nWorkshop.jpg",
+    link: "https://breadandnet.org/",
+    imagePosition: 'center 10%'
+  },
 
-      
-      {
-      date: "14-20 March 2026 - Internet Engineering Task Force - Shenzhen, China",
-      description: "PhD candidates Yuanyuan Zhou and Andrew Losty have received full support from the Department for Science, Innovation and Technology (DSIT) to participate in the 125th meeting of the Internet Engineering Task Force (IETF). This opportunity is funded through a DSIT grant awarded to the University of Glasgow under the project Enhancing UK Engagement with Internet Standardisation. At the meeting, they will take part in technical discussions and collaborative activities supporting the advancement and adoption of networking standards.",
-      image: "images/news/ietf-shenzhen.jpg",
-      link: "https://www.ietf.org/meeting/125/",
-     },
+  {
+    date: "14 October 2026 - Internet Measurement Conference (IMC), Karlsruhe, Germany",
+    description: "PhD candidate Andrew Losty, as primary author, presented a collaborative paper at the ACM Internet Measurement Conference (IMC) 2026, titled Beyond the Hype: Empirical Analysis of Matter Standard’s Security and Privacy. The paper evaluates the security and privacy of Matter smart-home devices, comparing their behavior with a non-Matter baseline. The research was conducted in collaboration with Northeastern University (USA), the National University of Sciences and Technology (Pakistan), and University College London (UCL). The co-authors were Tianrui Hu, Daniel J. Dubois, Narmeen Shafqat, Aanjhan Ranganathan, David Choffnes, Anna Maria Mandalari, and Andrew Losty.",
+    image: "images/news/AL-IMC-2026-2b.png",
+    link: "https://conferences.sigcomm.org/imc/2026/",
+    imagePosition: 'center 10%'
+  },
 
-      
-      {
-      date: "23–27 Feb 2026 - SDIoTSEC (Paper) NDSS (Poster) – San Diego",
-      description: "PhD candidate Andrew Losty attended the Network and Distributed System Security Symposium (NDSS) in San Diego, February 23–27. His paper, “An Analysis of Matter IoT Security Against International Standards and Regulatory Framework,” co-authored with Anna Maria Mandalari, was accepted to the SDIoTSec Workshop on Security and Privacy in Standardized IoT. A poster on the research was also presented at the main symposium. The work explores how the Matter IoT standard aligns with international security and regulatory requirements, contributing to discussions on IoT security assurance and compliance.",
-      image: "images/news/NDSS3.jpg",
-      link: "https://www.ndss-symposium.org/ndss-paper/24132",
-     },
-
-      
-
-      {
-      date: "13–15 Jan 2026 - CyberASAP Pathfinder Bootcamp – Birmingham",
-      description: "Mohammad Alhussan participated in the CyberASAP Pathfinder Bootcamp held in Birmingham from 13–15 January 2026. The bootcamp, delivered by Innovate UK Business Connect, focused on research commercialisation, startup formation, and early-stage venture development. The programme provided practical guidance, expert-led sessions, and valuable opportunities to engage with researchers, founders, and industry stakeholders.",
-      image: "images/news/cyberasap-birmingham-jan-2026.PNG",
-      link: "https://www.linkedin.com/posts/alhussan_cyberasap-innovateuk-cybersecurity-activity-7417646146736549888-U9d5?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC8VYKMB4FMP61RtSGfL9p4rR__w1xTv9PY",
-    },
+  {
+    date: "September 2026 - Fieldwork in Cairo, Egypt",
+    description: "PhD Student Ammara Yasin began fieldwork in Cairo for her Mozilla Foundation Early Career Fellowship, working with the American University in Cairo (AUC). The fieldwork covers internet measurement and national digital sovereignty, and pilots her methodology for identifying the apps and IoT devices that civil society relies on and that carry the highest risk to digital sovereignty.",
+    image: "images/news/AUC.jpg",
+    link: "TODO",
+    imagePosition: 'center 10%'
+  },
 
 
-      {
-      date: "5 Dec 2025 -  IO Inspire pitch finale",
-      description: "PhD Candidate Mohammad Alhussan presented at UCL's IO Inspire pitch finale on the security of wearable devices, demonstrating the real commercial opportunities facilitated by his research on security deviciencies in BLE-enabled medical devices.  ",
-      image: "images/news/mohammadInspirePitch",
-      link: "https://www.linkedin.com/posts/ucl-business-ltd_our-io-inspire-pitch-finale-last-week-was-activity-7404508965499322369-h1m8?",
-    },
+  {
+    date: "14 September 2026 - EU & Japan Cyber Resilience Act and JC-STAR Mapping: Preliminary Results presentation)",
+    description: "Ammara Yasin and Andrew Losty presented their preliminary results to the EU & Japan working group that is developing a mapping between the Cyber Resilience Act and JC-STAR. Ammara Yasin presented findings on Cyber Resilience Act (CRA) assessment mechanisms, national implementation strategies, and comparison with Japan’s JC-STAR scheme. Her work examined how CRA assessments are governed, how approaches may differ across EU Member States. Andrew Losty presented progress mapping JC-STAR ★3 Equipment requirements against ETSI EN 304 627. The mapping covers 47 requirements, categorised as Full Compliance, Partial Compliance, or No Matching Controls. Examples included resistance to brute-force attacks, algorithms for SSH authentication, and enabling services.",
+    image: "images/news/jc-star-logo.jpg",
+    link: "https://www.ipa.go.jp/en/security/jc-star/index.html",
+    imagePosition: 'center 10%'
+  },
 
-      
-    {
-      date: "19 Nov 2025 – IETF Draft 'IoT DNS Security and Privacy Guidelines' Adopted by IOTOPS WG",
-      description: "Dr Anna Maria Mandalari and PhD student Andrew Losty along with colleagues Abhishek Kumar Mishra, Jim Mozley, and Mathieu Cunche have had their IETF draft 'IoT DNS Security and Privacy Guidelines' successfully adopted by the IOTOPS Working Group.  This adoption is a key milestone. The draft will now undergo WG review for technical accuracy and consensus, followed by a Last Call, IESG review, and final approval by the RFC Editor before publication as a Best Current Practice (BCP) RFC.PhD.",  
-      image: "images/news/IETF.png",
-      link: "https://datatracker.ietf.org/doc/draft-mishra-iotops-iot-dns-guidelines/",
-    },
+  {
+    date: "2 July 2026 - Coseners 2025 (Next Generation Networking and Multi-Service Networks Workshop)",
+    description: "Andrew Losty presented his research detailing developments in the Matter Protocol, and presents the latest research in the Standard’s Security and Privacy at the The 38th Multi-Service Networks workshop(MSN 2026) This annual workshop brings together leading researchers and practitioners to explore cutting-edge developments across networking and communications.  Attending provided valuable opportunities to engage with the wider research community and exchange insights on emerging network technologies.",
+    image: "images/news/C2026-3.png",
+    link: "https://coseners.qmul.ac.uk/coseners-2026/",
+    imagePosition: 'center 10%'
+  },
+  {
+    date: "2 July 2026 - CYBERMED (Trust2Wear) Phase 2 Recommended for UCL Innovation Funding",
+    description: "We are pleased to share that CYBERMED (Trust2Wear): Dual-Communication Security for Wearable Medical Devices Using Intra-Body Communication – Phase 2 has been recommended for funding through UCL Innovation & Enterprise’s Knowledge Exchange and Innovation funding scheme. This was a highly competitive funding round, with 108 applications received and only a limited number of projects recommended for support. The project, led by Dr Anna Maria Mandalari with Dr Francesca Boem, Dr Aurelio Loris Canino and Mohammad Alhussan, will support the next stage of CYBERMED (Trust2Wear) development, exploring dual-communication approaches to improve the reliability and security of wearable medical devices using intra-body communication.",
+    image: "images/news/UCLI&E2.png",
+    link: "https://trust2wear.com/",
+    imagePosition: 'center 10%'
+  },
+  {
+    date: "10 April 2026 – ICURe Discover Programme – Innovate UK / The Helix Way",
+    description: "Mohammad Alhussan has secured a place on the ICURe Discover Programme, delivered by The Helix Way. The place is funded by Innovate UK and includes up to £2,500 for market discovery activity. The programme supports early-stage research commercialisation through guided customer discovery, training, and venture development activities. Participation in ICURe Discover represents an important milestone in exploring the commercial potential and real-world impact of research emerging from the SafeNetIoT Lab.",
+    image: "images/news/1727058_cover.jpg",
+    link: "https://www.ucl.ac.uk/iccs/news/2026/apr/phd-student-secures-icure-discover-grant-innovate-uk",
+  },
 
-    {
+  {
+    date: "9 April 2026 – Internet Society Early Career Fellow",
+    description: "Ammara Yasin has been selected as a Fellow on the Internet Society's Early Career Fellowship: a competitive, six-month programme that brings together a global cohort of 15 professionals working at the intersection of Internet technology, policy, and governance. The fellowship, delivered in partnership with the Oxford Internet Institute and American University, provides access to world-class experts and develops skills in leadership, advocacy, and Internet governance. Ammara's  participation reflects a commitment to bridging the gap between Internet engineering and policy, and to championing an open, globally connected, secure, and trustworthy Internet .",
+    image: "images/news/internet-society-logo-bg.jpg",
+    link: "https://iuk-business-connect.org.uk/opportunities/icure-discover/",
+  },
+
+
+  {
+    date: "14-20 March 2026 - Internet Engineering Task Force - Shenzhen, China",
+    description: "PhD candidates Yuanyuan Zhou and Andrew Losty have received full support from the Department for Science, Innovation and Technology (DSIT) to participate in the 125th meeting of the Internet Engineering Task Force (IETF). This opportunity is funded through a DSIT grant awarded to the University of Glasgow under the project Enhancing UK Engagement with Internet Standardisation. At the meeting, they will take part in technical discussions and collaborative activities supporting the advancement and adoption of networking standards.",
+    image: "images/news/ietf-shenzhen.jpg",
+    link: "https://www.ietf.org/meeting/125/",
+  },
+
+
+  {
+    date: "23–27 Feb 2026 - SDIoTSEC (Paper) NDSS (Poster) – San Diego",
+    description: "PhD candidate Andrew Losty attended the Network and Distributed System Security Symposium (NDSS) in San Diego, February 23–27. His paper, “An Analysis of Matter IoT Security Against International Standards and Regulatory Framework,” co-authored with Anna Maria Mandalari, was accepted to the SDIoTSec Workshop on Security and Privacy in Standardized IoT. A poster on the research was also presented at the main symposium. The work explores how the Matter IoT standard aligns with international security and regulatory requirements, contributing to discussions on IoT security assurance and compliance.",
+    image: "images/news/NDSS3.jpg",
+    link: "https://www.ndss-symposium.org/ndss-paper/24132",
+  },
+
+
+
+  {
+    date: "13–15 Jan 2026 - CyberASAP Pathfinder Bootcamp – Birmingham",
+    description: "Mohammad Alhussan participated in the CyberASAP Pathfinder Bootcamp held in Birmingham from 13–15 January 2026. The bootcamp, delivered by Innovate UK Business Connect, focused on research commercialisation, startup formation, and early-stage venture development. The programme provided practical guidance, expert-led sessions, and valuable opportunities to engage with researchers, founders, and industry stakeholders.",
+    image: "images/news/cyberasap-birmingham-jan-2026.PNG",
+    link: "https://www.linkedin.com/posts/alhussan_cyberasap-innovateuk-cybersecurity-activity-7417646146736549888-U9d5?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC8VYKMB4FMP61RtSGfL9p4rR__w1xTv9PY",
+  },
+
+
+  {
+    date: "5 Dec 2025 -  IO Inspire pitch finale",
+    description: "PhD Candidate Mohammad Alhussan presented at UCL's IO Inspire pitch finale on the security of wearable devices, demonstrating the real commercial opportunities facilitated by his research on security deviciencies in BLE-enabled medical devices.  ",
+    image: "images/news/mohammadInspirePitch",
+    link: "https://www.linkedin.com/posts/ucl-business-ltd_our-io-inspire-pitch-finale-last-week-was-activity-7404508965499322369-h1m8?",
+  },
+
+
+  {
+    date: "19 Nov 2025 – IETF Draft 'IoT DNS Security and Privacy Guidelines' Adopted by IOTOPS WG",
+    description: "Dr Anna Maria Mandalari and PhD student Andrew Losty along with colleagues Abhishek Kumar Mishra, Jim Mozley, and Mathieu Cunche have had their IETF draft 'IoT DNS Security and Privacy Guidelines' successfully adopted by the IOTOPS Working Group.  This adoption is a key milestone. The draft will now undergo WG review for technical accuracy and consensus, followed by a Last Call, IESG review, and final approval by the RFC Editor before publication as a Best Current Practice (BCP) RFC.PhD.",
+    image: "images/news/IETF.png",
+    link: "https://datatracker.ietf.org/doc/draft-mishra-iotops-iot-dns-guidelines/",
+  },
+
+  {
     date: "20–24 Oct 2024 – RIPE 91 Meeting Bucharest",
     description: "PhD candidate Andrew Losty was selected to be part of the RACI (RIPE Academic Cooperation Initiative) and invited to present his research at the RIPE 91 Meeting in Bucharest, Romania. He delivered two research presentations. (1) Main Plenary Session - Towards Operational and Security Best Practices for DNS in the Internet of Things and (2) IoT Workshop - Beyond the Hype Investigating Matter Standard’s Security and Privacy.",
     image: "images/news/andrew1.png",
     link: "https://ripe91.ripe.net/",
   },
 
-   {
+  {
     date: "September to October 2025 - Weizenbaumm Institute Fellowship",
     description:
       "PhD Student Ammara Yasin was awarded a month long fellowship at the Weizenbaum Institut in Berlin; a top research institute for interdisciplinary digitalization research. She worked with Dr Volker Stocker to develop a Layered Taxonomy of Network Shutdown Circumvention Methods, evaluating their efficacy against state-level adversaries with a focus on surveillance-resistance and user privacy. ",
@@ -177,7 +185,7 @@ export const allNews = [
     link: "https://www.weizenbaum-institut.de/en/portrait/p/ammara-yasin/",
     imagePosition: 'center 10%'
   },
-  
+
   {
     date: "September 2025 - Recognition by H.H. the Crown Prince of Kuwait in London",
     description:
