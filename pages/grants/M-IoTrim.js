@@ -17,7 +17,7 @@ export default function MIotrimGrant() {
       <p><strong>Funder:</strong> Huawei-UCL NNTI Joint Laboratory</p>
       <p><strong>Scheme:</strong> Base Exploratory Project</p>
       <p><strong>Partners:</strong> NHS; UK Dementia Research Institute</p>
-      <p><strong>Duration:</strong> 1 February 2025 – 31 January 2028</p>
+      <p><strong>Duration:</strong> 1 April 2023 – 30 March 2027</p>
       <p><strong>Keywords:</strong> Internet of Things, medical IoT, machine learning</p>
 
       <section className="mt-5">

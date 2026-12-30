@@ -85,15 +85,6 @@ const grantsByYear = [
         href: '/grants/EPSRC-IAA',
       },
       {
-        title: 'M-IoTrim',
-        people: 'Dr Anna Maria Mandalari (PI), Yuanyuan Zhou',
-        funder: 'Huawei-UCL NNTI Joint Laboratory',
-        scheme: 'Base Exploratory Project',
-        image: nntiImg,
-        imageAlt: 'Huawei NNTI Joint Laboratory',
-        href: '/grants/M-IoTrim',
-      },
-      {
         title: 'Pump Priming Collaboration between UK and EU Partners 2025-26',
         people: 'Dr Anna Maria Mandalari (PI)',
         funder: 'The British Academy',
@@ -115,6 +106,20 @@ const grantsByYear = [
         image: kfasImg,
         imageAlt: 'Kuwait Foundation for the Advancement of Sciences (KFAS)',
         href: '/grants/KFAS',
+      },
+    ],
+  },
+  {
+    year: '2023',
+    grants: [
+      {
+        title: 'M-IoTrim',
+        people: 'Dr Anna Maria Mandalari (PI), Yuanyuan Zhou',
+        funder: 'Huawei-UCL NNTI Joint Laboratory',
+        scheme: 'Base Exploratory Project',
+        image: nntiImg,
+        imageAlt: 'Huawei NNTI Joint Laboratory',
+        href: '/grants/M-IoTrim',
       },
     ],
   },
